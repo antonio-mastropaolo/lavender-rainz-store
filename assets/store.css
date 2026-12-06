@@ -159,7 +159,7 @@ section.land{padding:clamp(52px,8vw,104px) 0}
 .tile{background:linear-gradient(175deg,#FCFAF6,#F1ECE3)}
 .pr .visual{aspect-ratio:4/5}.pr .visual img{width:78%;height:auto}
 @media(max-width:980px){.founder,.mv2,.clean2,.contact2{grid-template-columns:1fr}.steps2,.prom{grid-template-columns:1fr 1fr}.portrait{margin:0;width:calc(100% - 14px)}}
-@media(max-width:600px){.steps2,.prom{grid-template-columns:1fr}}
+@media(max-width:600px){.steps2,.prom{grid-template-columns:1fr}.related .grid{grid-template-columns:1fr!important}}
 
 .links a.btn{padding:11px 20px;border:1px solid var(--plum);border-bottom:1px solid var(--plum)}
 .links a.btn:hover{background:var(--plum2);color:#F4F0F7;border-color:var(--plum2)}
